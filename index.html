@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Civan | Web Tasarım</title>
+
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+
+body{
+margin:0;
+font-family:Segoe UI,Arial;
+background:#020b1f;
+color:#e5e7eb;
+}
+
+/* ===== MENU ===== */
+header{
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.menu-bg{
+background:rgba(15,23,42,0.65);
+backdrop-filter:blur(14px);
+border-bottom:1px solid rgba(147,197,253,0.25);
+}
+
+.nav{
+max-width:1200px;
+margin:auto;
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:10px;
+padding:14px;
+}
+
+.nav button{
+background:transparent;
+border:1px solid rgba(147,197,253,0.4);
+color:#e5e7eb;
+padding:10px 16px;
+border-radius:10px;
+cursor:pointer;
+font-size:15px;
+transition:.25s;
+}
+
+.nav button:hover{
+background:#2563eb;
+border-color:#2563eb;
+transform:translateY(-2px);
+}
+
+/* ===== HERO ===== */
+.hero{
+padding:90px 20px 70px;
+text-align:center;
+}
+
+.hero h1{
+font-size:46px;
+margin-bottom:10px;
+color:#93c5fd;
+}
+
+.hero p{
+opacity:.85;
+font-size:19px;
+}
+
+/* ===== SECTIONS ===== */
+section{
+max-width:1000px;
+margin:auto;
+padding:60px 20px;
+
+/* 🔥 ÖNEMLİ SATIR – MENÜ BAŞLIĞI ARTIK KAPATMAZ */
+scroll-margin-top:100px;
+}
+
+h2{
+color:#93c5fd;
+margin-bottom:18px;
+font-size:30px;
+}
+
+/* ===== CARDS ===== */
+.cards{
+display:flex;
+flex-wrap:wrap;
+gap:20px;
+}
+
+.card{
+flex:1;
+min-width:200px;
+padding:28px;
+border-radius:6px; /* kare ama yumuşak */
+background:linear-gradient(135deg,#1e3a8a,#2563eb);
+color:white;
+font-size:18px;
+transition:.3s;
+}
+
+.card.soft{
+background:linear-gradient(135deg,#1e40af,#3b82f6);
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+/* ===== SKILLS (ÇİZGİ) ===== */
+.skill{
+margin-bottom:22px;
+}
+
+.skill span{
+display:block;
+margin-bottom:6px;
+font-size:18px;
+}
+
+.bar{
+width:100%;
+height:12px;
+background:#020b1f;
+border-radius:6px;
+overflow:hidden;
+border:1px solid #2563eb;
+}
+
+.bar div{
+height:100%;
+background:linear-gradient(90deg,#3b82f6,#93c5fd);
+border-radius:6px;
+transition:width 1s ease;
+}
+
+/* ===== FORM ===== */
+form{
+max-width:600px;
+display:flex;
+flex-direction:column;
+gap:12px;
+}
+
+input,textarea{
+background:#020b1f;
+border:1px solid #2563eb;
+color:white;
+padding:12px;
+border-radius:8px;
+font-size:15px;
+}
+
+textarea{
+min-height:120px;
+resize:none;
+}
+
+form button{
+background:#2563eb;
+border:none;
+color:white;
+padding:12px;
+border-radius:10px;
+cursor:pointer;
+font-size:16px;
+transition:.2s;
+}
+
+form button:hover{
+background:#3b82f6;
+}
+
+/* ===== CV ===== */
+iframe{
+width:100%;
+height:500px;
+border:none;
+border-radius:10px;
+background:#020b1f;
+}
+
+a{color:#93c5fd}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="menu-bg">
+  <div class="nav">
+    <button onclick="go('about')">Hakkımızda</button>
+    <button onclick="go('goal')">Amacımız</button>
+    <button onclick="go('services')">Hizmetler</button>
+    <button onclick="go('projects')">Projeler</button>
+    <button onclick="go('skills')">Yetenekler</button>
+    <button onclick="go('work')">Nasıl Çalışıyorum</button>
+    <button onclick="go('pricing')">Fiyatlar</button>
+    <button onclick="go('cv')">CV</button>
+    <button onclick="go('contact')">İletişim</button>
+  </div>
+</div>
+</header>
+
+<div class="hero">
+<h1>Civan Taşdemir</h1>
+<p>Öğrenci • Web Tasarım • Modern & Koyu Mavi Arayüzler</p>
+</div>
+
+<section id="about">
+<h2>Hakkımızda</h2>
+<p>
+Selamlar, ben Civan Taşdemir. 9. sınıf öğrencisiyim ve yaklaşık 3 yıldır
+yazılımla ilgileniyorum. Modern, sade ve kullanıcı dostu web siteleri
+geliştiriyorum.
+</p>
+</section>
+
+<section id="goal">
+<h2>Amacımız</h2>
+<p>
+Ulaşılabilir fiyatlarla firmalar, okullar ve bireysel projeler için
+profesyonel web çözümleri sunmak.
+</p>
+</section>
+
+<section id="services">
+<h2>Hizmetlerimiz</h2>
+<div class="cards">
+  <div class="card">Firmaya Özel Web Sitesi</div>
+  <div class="card soft">Bilgilendirme Siteleri</div>
+  <div class="card">Okul / Proje Tanıtımı</div>
+</div>
+</section>
+
+<section id="projects">
+<h2>Projeler</h2>
+<div class="cards">
+  <div class="card soft">Kişisel Portföy</div>
+  <div class="card">Firma Tanıtım Sitesi</div>
+  <div class="card soft">Okul Web Sitesi</div>
+</div>
+</section>
+
+<section id="skills">
+<h2>Yetenekler</h2>
+
+<div class="skill">
+<span>HTML</span>
+<div class="bar"><div style="width:90%"></div></div>
+</div>
+
+<div class="skill">
+<span>CSS</span>
+<div class="bar"><div style="width:85%"></div></div>
+</div>
+
+<div class="skill">
+<span>JavaScript</span>
+<div class="bar"><div style="width:70%"></div></div>
+</div>
+
+<div class="skill">
+<span>Responsive Tasarım</span>
+<div class="bar"><div style="width:80%"></div></div>
+</div>
+</section>
+
+<section id="work">
+<h2>Nasıl Çalışıyorum</h2>
+<ol>
+<li>İhtiyaç Analizi</li>
+<li>Tasarım</li>
+<li>Geliştirme</li>
+<li>Test & Teslim</li>
+</ol>
+</section>
+
+<section id="pricing">
+<h2>Fiyatlandırma</h2>
+<div class="cards">
+  <div class="card soft">Başlangıç<br><b>750 TL</b></div>
+  <div class="card">Standart<br><b>1250 TL</b></div>
+  <div class="card soft">Özel<br><b>Görüşülür</b></div>
+</div>
+</section>
+
+<section id="cv">
+<h2>CV</h2>
+<iframe src="cv.pdf"></iframe>
+</section>
+
+<section id="contact">
+<h2>İletişim</h2>
+
+<form>
+<input type="text" placeholder="İsminiz">
+<input type="email" placeholder="E-posta">
+<textarea placeholder="Mesajınız"></textarea>
+<button type="button">Gönder</button>
+</form>
+
+<p style="margin-top:15px">
+📧 <a href="mailto:civan.tasdemir.iletisim@gmail.com">civan.tasdemir.iletisim@gmail.com</a>
+</p>
+</section>
+
+<script>
+function go(id){
+document.getElementById(id).scrollIntoView({behavior:"smooth"});
+}
+</script>
+
+</body>
+</html>
